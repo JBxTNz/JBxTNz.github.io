@@ -76,9 +76,12 @@
     document.title = p.name + " — Portfolio";
 
     $("#lead").innerHTML =
+      "<div>" +
       "<h1>" + esc(p.name) + (p.nickname ? ' <span class="muted">(' + esc(p.nickname) + ")</span>" : "") + "</h1>" +
       '<div class="role">' + esc(p.role) + (p.location ? " · " + esc(p.location) : "") + "</div>" +
-      p.intro.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("");
+      p.intro.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
+      "</div>" +
+      '<div class="avatar">' + (p.photo ? '<img src="' + esc(p.photo) + '" alt="' + esc(p.name) + '">' : "") + "</div>";
 
     $("#education").innerHTML = p.education.map(function (e) {
       return '<li><span class="k">' + esc(e.period) + "</span><span>" + esc(e.title) +

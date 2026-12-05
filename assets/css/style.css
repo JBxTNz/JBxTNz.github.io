@@ -1,23 +1,24 @@
 :root {
-  --bg: #fafaf8;
-  --text: #1a1a1a;
-  --muted: #6e6e6a;
-  --line: #e4e4df;
-  --soft: #f0f0ec;
+  --bg: #eaefef;
+  --text: #25343f;
+  --muted: #5a6873;
+  --line: #bfc9d1;
+  --soft: #dde4e6;
+  --accent: #ff9b51;
   --sans: "IBM Plex Sans Thai", "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", "IBM Plex Sans Thai", ui-monospace, SFMono-Regular, Menlo, monospace;
   --width: 760px;
-  --c0: #1a1a1a; --c1: #555; --c2: #888; --c3: #aaa; --c4: #c8c8c4; --c5: #ddd;
+  --c0: #25343f; --c1: #ff9b51; --c2: #5a6873; --c3: #8e9aa4; --c4: #bfc9d1; --c5: #d5dde2;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #141414;
-    --text: #e8e8e4;
-    --muted: #9a9a94;
-    --line: #2a2a28;
-    --soft: #1d1d1c;
-    --c0: #e8e8e4; --c1: #b4b4ae; --c2: #8a8a84; --c3: #66665f; --c4: #4a4a46; --c5: #363634;
+    --bg: #25343f;
+    --text: #eaefef;
+    --muted: #bfc9d1;
+    --line: #3d4d59;
+    --soft: #2e3e4a;
+    --c0: #eaefef; --c1: #ff9b51; --c2: #bfc9d1; --c3: #8e9aa4; --c4: #5a6873; --c5: #3d4d59;
   }
 }
 
@@ -37,7 +38,7 @@ body {
 }
 
 a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
-a:hover { text-decoration-color: currentColor; }
+a:hover { text-decoration-color: var(--accent); }
 
 img { display: block; max-width: 100%; }
 
@@ -57,6 +58,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .nav { display: flex; gap: 24px; font-size: 0.9375rem; }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a:hover, .nav a[aria-current="page"] { color: var(--text); }
+.nav a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--accent); }
 
 main { padding: 64px 0 96px; }
 
@@ -69,6 +71,10 @@ main { padding: 64px 0 96px; }
 .lead h1 { margin-bottom: 4px; }
 .lead .role { color: var(--muted); margin-bottom: 24px; }
 .lead p { max-width: 58ch; }
+
+.profile { display: grid; grid-template-columns: 1fr 160px; gap: 40px; align-items: start; }
+.avatar { width: 160px; aspect-ratio: 1; border: 1px solid var(--line); background: var(--soft); overflow: hidden; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; }
 
 .muted { color: var(--muted); }
 .mono { font-family: var(--mono); font-size: 0.8125rem; }
@@ -85,7 +91,8 @@ main { padding: 64px 0 96px; }
 .project-list > li { border-top: 1px solid var(--line); }
 .project-list > li:first-child { border-top: 0; }
 .project-row { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 28px 0; text-decoration: none; }
-.project-row:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+.project-row:hover h3 { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.project-row:hover .thumb { border-color: var(--accent); }
 .project-row .thumb { aspect-ratio: 16 / 10; border: 1px solid var(--line); background: var(--soft); overflow: hidden; }
 .project-row .thumb img { width: 100%; height: 100%; object-fit: cover; }
 .project-row h3 { margin-bottom: 6px; }
@@ -111,7 +118,7 @@ main { padding: 64px 0 96px; }
 .shots figcaption { font-family: var(--mono); font-size: 0.75rem; color: var(--muted); margin-top: 8px; }
 
 .tasks li { position: relative; padding-left: 20px; margin-bottom: 6px; }
-.tasks li::before { content: "–"; position: absolute; left: 0; color: var(--muted); }
+.tasks li::before { content: "–"; position: absolute; left: 0; color: var(--accent); }
 
 .lang-bar { display: flex; height: 6px; background: var(--soft); margin-bottom: 12px; }
 .lang-bar span { display: block; height: 100%; }
@@ -132,6 +139,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; }
 @media (max-width: 640px) {
   main { padding: 40px 0 72px; }
   .section { grid-template-columns: 1fr; gap: 12px; padding: 32px 0; }
+  .profile { grid-template-columns: 1fr; gap: 24px; }
+  .profile .avatar { order: -1; width: 112px; }
   .rows li { grid-template-columns: 1fr; gap: 0; }
   .project-row { grid-template-columns: 1fr; gap: 16px; }
   .compact li { flex-direction: column; gap: 2px; }
