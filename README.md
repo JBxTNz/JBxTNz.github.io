@@ -13,6 +13,7 @@ Portfolio แบบ static (HTML / CSS / JavaScript ล้วน ไม่มี
 แก้ทุกอย่างได้ที่ `data/content.js`
 
 - เพิ่มผลงาน: เพิ่ม object ใน `projects` โดยใส่ `repo` ให้ตรงกับชื่อ repository บน GitHub
+- รูปโปรไฟล์: วางไฟล์ไว้ใน `assets/` แล้วแก้ `profile.photo` (ตอนนี้เป็นรูปตัวอย่าง `assets/profile.svg`)
 - ภาพหน้าจอ: วางไฟล์ไว้ที่ `assets/projects/<ชื่อ repo>/` แล้วแก้ path ใน `screenshots` (ตอนนี้เป็นภาพตัวอย่าง `.svg`)
 - repo ที่ไม่ได้อยู่ใน `projects` และไม่ใช่ fork จะขึ้นในส่วน "Repository อื่น ๆ" อัตโนมัติ ซ่อนได้ด้วย `hidden`
 

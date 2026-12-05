@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
-  <rect width="1600" height="1000" fill="#f0f0ec"/>
-  <rect x="0" y="0" width="1600" height="56" fill="#e4e4df"/>
-  <circle cx="36" cy="28" r="7" fill="#c8c8c4"/><circle cx="60" cy="28" r="7" fill="#c8c8c4"/><circle cx="84" cy="28" r="7" fill="#c8c8c4"/>
-  <rect x="160" y="140" width="520" height="28" fill="#dcdcd6"/>
-  <rect x="160" y="196" width="860" height="16" fill="#e4e4df"/>
-  <rect x="160" y="228" width="760" height="16" fill="#e4e4df"/>
-  <rect x="160" y="300" width="1280" height="520" fill="none" stroke="#dcdcd6" stroke-width="2"/>
-  <text x="800" y="548" text-anchor="middle" font-family="IBM Plex Sans Thai, Noto Sans Thai, Tahoma, sans-serif" font-size="30" fill="#9a9a94">หน้ารายละเอียด</text>
-  <text x="800" y="596" text-anchor="middle" font-family="IBM Plex Sans Thai, Noto Sans Thai, Tahoma, sans-serif" font-size="22" fill="#b4b4ae">แทนที่ไฟล์นี้ด้วยภาพหน้าจอจริง · assets/projects/E-Book-market-website/2.svg</text>
+  <rect width="1600" height="1000" fill="#dde4e6"/>
+  <rect x="0" y="0" width="1600" height="56" fill="#cfd8dd"/>
+  <circle cx="36" cy="28" r="7" fill="#bfc9d1"/><circle cx="60" cy="28" r="7" fill="#bfc9d1"/><circle cx="84" cy="28" r="7" fill="#bfc9d1"/>
+  <rect x="160" y="140" width="520" height="28" fill="#bfc9d1"/>
+  <rect x="160" y="196" width="860" height="16" fill="#cfd8dd"/>
+  <rect x="160" y="228" width="760" height="16" fill="#cfd8dd"/>
+  <rect x="160" y="300" width="1280" height="520" fill="none" stroke="#bfc9d1" stroke-width="2"/>
+  <text x="800" y="548" text-anchor="middle" font-family="IBM Plex Sans Thai, Noto Sans Thai, Tahoma, sans-serif" font-size="30" fill="#5a6873">หน้ารายละเอียด</text>
+  <text x="800" y="596" text-anchor="middle" font-family="IBM Plex Sans Thai, Noto Sans Thai, Tahoma, sans-serif" font-size="22" fill="#8e9aa4">แทนที่ไฟล์นี้ด้วยภาพหน้าจอจริง · assets/projects/E-Book-market-website/2.svg</text>
 </svg>
