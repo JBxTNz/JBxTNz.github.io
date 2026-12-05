@@ -56,8 +56,9 @@ window.PORTFOLIO = {
       ],
       stack: ["Node.js", "JavaScript", "Python", "scikit-learn", "Jupyter"],
       screenshots: [
-        { src: "assets/projects/Prediction_Stock_Price/1.svg", caption: "หน้า Forecast" },
-        { src: "assets/projects/Prediction_Stock_Price/2.svg", caption: "หน้า Backtest" }
+        { src: "assets/projects/Prediction_Stock_Price/ForecastPage1.png", caption: "หน้า Forecast" },
+        { src: "assets/projects/Prediction_Stock_Price/ForecastPage2.png", caption: "หน้า Forecast" },
+        { src: "assets/projects/Prediction_Stock_Price/BacktestPage.png", caption: "หน้า Backtest" }
       ],
       live: ""
     },
@@ -76,29 +77,7 @@ window.PORTFOLIO = {
       ],
       stack: ["Python", "HTML", "CSS"],
       screenshots: [
-        { src: "assets/projects/BaB-your-Ai-companion/1.svg", caption: "หน้าแรก" },
-        { src: "assets/projects/BaB-your-Ai-companion/2.svg", caption: "หน้าแชต" }
-      ],
-      live: ""
-    },
-    {
-      repo: "Weather-Report-Bot-Discord-",
-      title: "Weather Report Bot",
-      year: "2569",
-      type: "โปรเจกต์ส่วนตัว",
-      summary: "เวิร์กโฟลว์ n8n ที่ส่งรายงานสภาพอากาศพร้อมคำแนะนำการเตรียมตัวเป็นภาษาไทยไปยัง Discord ทุกเช้า",
-      about: "เวิร์กโฟลว์อัตโนมัติที่ทำงานทุกวันเวลา 05:00 น. ดึงข้อมูลจาก OpenWeatherMap จัดกลุ่มสภาพอากาศตามอุณหภูมิและฝน แล้วสร้างคำแนะนำ คำเตือน และกิจกรรมที่ควรเลี่ยง ก่อนส่งเข้าแชนแนล Discord โดยกันไม่ให้ส่งซ้ำเกินวันละครั้งต่อเมือง",
-      role: "ทำคนเดียว",
-      tasks: [
-        "ออกแบบลำดับโหนดใน n8n ตั้งแต่ Trigger จนถึงส่งข้อความ",
-        "เขียน Function สำหรับจัดรูปข้อมูลและกันข้อความซ้ำ",
-        "เขียน Rule Engine สร้างคำแนะนำตามสภาพอากาศ",
-        "จัดรูปแบบข้อความที่ส่งเข้า Discord"
-      ],
-      stack: ["n8n", "JavaScript", "OpenWeatherMap API", "Discord Webhook"],
-      screenshots: [
-        { src: "assets/projects/Weather-Report-Bot-Discord-/1.svg", caption: "เวิร์กโฟลว์ใน n8n" },
-        { src: "assets/projects/Weather-Report-Bot-Discord-/2.svg", caption: "ข้อความใน Discord" }
+        { src: "assets/projects/BaB-your-Ai-companion/chatpage.png", caption: "หน้าแรก" }
       ],
       live: ""
     },
@@ -117,32 +96,20 @@ window.PORTFOLIO = {
       ],
       stack: ["C#", "ASP.NET MVC", "Razor", "CSS"],
       screenshots: [
-        { src: "assets/projects/E-Book-market-website/1.svg", caption: "หน้ารายการหนังสือ" },
-        { src: "assets/projects/E-Book-market-website/2.svg", caption: "หน้ารายละเอียด" }
-      ],
-      live: ""
-    },
-    {
-      repo: "_multipages",
-      title: "Multipages",
-      year: "2567",
-      type: "งานรายวิชา",
-      summary: "เว็บหลายหน้าด้วย React + Vite ฝึกการทำ routing และแยก layout",
-      about: "เว็บแอปพลิเคชัน React ที่มีหลายหน้า ใช้ layout ร่วมกันและสลับหน้าด้วย router โดยไม่โหลดหน้าใหม่",
-      role: "ทำคนเดียว",
-      tasks: [
-        "ตั้งโปรเจกต์ด้วย Vite",
-        "แยกคอมโพเนนต์ layout และ pages",
-        "ทำ routing ระหว่างหน้า"
-      ],
-      stack: ["React", "Vite", "JavaScript", "CSS"],
-      screenshots: [
-        { src: "assets/projects/_multipages/1.svg", caption: "หน้าแรก" },
-        { src: "assets/projects/_multipages/2.svg", caption: "หน้าอื่น" }
+        { src: "assets/projects/E-Book-market-website/Homepage.png", caption: "หน้ารายการหนังสือ" },
+        { src: "assets/projects/E-Book-market-website/Detailpage.png", caption: "หน้ารายละเอียด" },
+        { src: "assets/projects/E-Book-market-website/DashBoard.png", caption: "หน้าแดชบอร์ด" }
       ],
       live: ""
     }
   ],
 
-  hidden: ["JBxTNz.github.io", "FinalProject"]
+  hidden: [
+    "JBxTNz.github.io",
+    "FinalProject",
+    "banana",
+    "E-Book-market",
+    "Weather-Report-Bot-Discord-",
+    "_multipages"
+  ]
 };
