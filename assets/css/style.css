@@ -7,6 +7,7 @@
   --sans: "IBM Plex Sans Thai", "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", "IBM Plex Sans Thai", ui-monospace, SFMono-Regular, Menlo, monospace;
   --width: 760px;
+  --c0: #1a1a1a; --c1: #555; --c2: #888; --c3: #aaa; --c4: #c8c8c4; --c5: #ddd;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -16,6 +17,7 @@
     --muted: #9a9a94;
     --line: #2a2a28;
     --soft: #1d1d1c;
+    --c0: #e8e8e4; --c1: #b4b4ae; --c2: #8a8a84; --c3: #66665f; --c4: #4a4a46; --c5: #363634;
   }
 }
 

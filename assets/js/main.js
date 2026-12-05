@@ -130,7 +130,7 @@
   }
 
   /* ---------- project detail ---------- */
-  var GRAYS = ["#1a1a1a", "#555", "#888", "#aaa", "#c8c8c4", "#ddd"];
+  var GRAYS = ["var(--c0)", "var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)"];
 
   function renderLanguages(langs) {
     var entries = Object.keys(langs).map(function (k) { return [k, langs[k]]; })
