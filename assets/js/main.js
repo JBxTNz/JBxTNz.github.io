@@ -211,6 +211,50 @@
     });
   }
 
+  /* ---------- scroll reveal ---------- */
+  var REVEAL_SEL =
+    ".lead, .section, .project-list > li, .compact li, .pager, " +
+    ".detail-head, .shots figure, .avatar, .lang-bar";
+  var revealIO = null;
+
+  function initReveal() {
+    if (!("IntersectionObserver" in window)) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    revealIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          revealIO.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: "0px 0px -5% 0px" });
+
+    function scan(node) {
+      if (node.nodeType !== 1) return;
+      if (node.matches && node.matches(REVEAL_SEL)) {
+        node.classList.add("reveal");
+        revealIO.observe(node);
+      }
+      node.querySelectorAll(REVEAL_SEL).forEach(function (el) {
+        if (!el.classList.contains("reveal")) {
+          el.classList.add("reveal");
+          revealIO.observe(el);
+        }
+      });
+    }
+
+    document.querySelectorAll(REVEAL_SEL).forEach(function (el) {
+      el.classList.add("reveal");
+      revealIO.observe(el);
+    });
+
+    new MutationObserver(function (muts) {
+      muts.forEach(function (m) {
+        m.addedNodes.forEach(scan);
+      });
+    }).observe(document.body, { childList: true, subtree: true });
+  }
+
   /* ---------- common ---------- */
   function renderChrome() {
     var brand = $(".brand");
@@ -221,6 +265,7 @@
     if (gh) gh.href = "https://github.com/" + data.github;
   }
 
+  initReveal();
   renderChrome();
   var page = document.body.getAttribute("data-page");
   if (page === "home") renderHome();

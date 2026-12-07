@@ -131,6 +131,29 @@ main { padding: 64px 0 96px; }
 .pager small { display: block; color: var(--muted); font-family: var(--mono); font-size: 0.75rem; }
 .pager .next { text-align: right; margin-left: auto; }
 
+/* animations */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+  }
+  .reveal.in { opacity: 1; transform: none; }
+
+  .project-list > li.reveal:nth-child(2) { transition-delay: 0.05s; }
+  .project-list > li.reveal:nth-child(3) { transition-delay: 0.1s; }
+  .project-list > li.reveal:nth-child(n+4) { transition-delay: 0.15s; }
+
+  .nav a { transition: color 0.2s ease, box-shadow 0.25s ease; }
+  .project-row .thumb { transition: border-color 0.25s ease; }
+  .project-row .thumb img { transition: transform 0.35s ease; }
+  .project-row:hover .thumb img { transform: scale(1.04); }
+  .avatar { transition: border-color 0.25s ease; }
+  .shots img { transition: border-color 0.25s ease; }
+  .shots figure:hover img { border-color: var(--accent); }
+  .lang-bar span { transition: width 0.8s ease; }
+}
+
 .notice { color: var(--muted); font-size: 0.875rem; }
 
 footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 0.8125rem; color: var(--muted); }
